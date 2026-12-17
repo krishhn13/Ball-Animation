@@ -1,0 +1,45 @@
+{
+  "name": "Animation Tester",
+  "id": "com.example.animationtester",
+  "version": "1.0.0",
+  "build": 1,
+  "defaultLocale": "en",
+  "consistency": "adapted",
+  "platforms": [
+    "ios",
+    "android",
+    "web"
+  ],
+  "logic": "shared",
+  "orientation": "default",
+  "userInterfaceStyle": "automatic",
+  "icon": {
+    "image": "icon.png",
+    "ios": {
+      "image": "icon.png"
+    },
+    "android": {
+      "image": "icon.png"
+    },
+    "web": {
+      "favicon": "icon.png"
+    }
+  },
+  "ios": {
+    "bundleIdentifier": "com.example.animationtester",
+    "buildNumber": 1,
+    "deploymentTarget": "17.0"
+  },
+  "android": {
+    "package": "com.example.animationtester",
+    "versionCode": 1,
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "allowBackup": true,
+    "softwareKeyboardLayoutMode": "resize"
+  },
+  "web": {
+    "name": "Animation Tester",
+    "lang": "en"
+  }
+}

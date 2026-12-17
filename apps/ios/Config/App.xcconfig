@@ -1,0 +1,34 @@
+// The app target. Its name, bundle ID and version come from contracts/app.json (via Identity.xcconfig).
+#include "Identity.xcconfig"
+#include "AppInfo.xcconfig"
+
+PRODUCT_NAME = App
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_ID)
+MARKETING_VERSION = $(APP_VERSION)
+CURRENT_PROJECT_VERSION = $(APP_BUILD)
+IPHONEOS_DEPLOYMENT_TARGET = $(APP_DEPLOYMENT_TARGET)
+
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_CFBundleDisplayName = $(APP_DISPLAY_NAME)
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES
+INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES
+INFOPLIST_KEY_UILaunchScreen_Generation = YES
+INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = $(APP_ORIENTATIONS_IPHONE)
+INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = $(APP_ORIENTATIONS_IPAD)
+
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor
+ENABLE_PREVIEWS = YES
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks
+
+// The shared Rust static library. `make gen-ios` writes both slices. -force_load keeps every exported symbol.
+LOGIC_DEVICE = $(SRCROOT)/App/Generated/Rust/device/liblogic.a
+LOGIC_SIMULATOR = $(SRCROOT)/App/Generated/Rust/simulator/liblogic.a
+OTHER_LDFLAGS[sdk=iphoneos*] = $(inherited) -force_load $(LOGIC_DEVICE)
+OTHER_LDFLAGS[sdk=iphonesimulator*] = $(inherited) -force_load $(LOGIC_SIMULATOR)
+HEADER_SEARCH_PATHS = $(inherited) $(SRCROOT)/App/Generated
+SWIFT_INCLUDE_PATHS = $(inherited) $(SRCROOT)/App/Generated
+OTHER_SWIFT_FLAGS = $(inherited) -Xcc -fmodule-map-file=$(SRCROOT)/App/Generated/LogicFFI.modulemap
+
+// To run on a device, set your Apple Developer team ID.
+DEVELOPMENT_TEAM =

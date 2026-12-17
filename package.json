@@ -1,0 +1,20 @@
+{
+  "name": "animation-tester",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "gen": "geeknative gen",
+    "check": "geeknative check",
+    "doctor": "geeknative doctor",
+    "parity": "geeknative parity",
+    "dev": "npm run dev --workspace apps/web",
+    "notify": "node scripts/notify.mjs",
+    "admin": "node admin/server.mjs"
+  },
+  "devDependencies": {
+    "firebase-admin": "^13.6.0",
+    "geeknative": "file:.geeknative/geeknative-0.1.1-49aa4cfa-dirty.tgz"
+  }
+}
