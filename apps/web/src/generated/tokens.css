@@ -49,6 +49,15 @@
   --color-outline: #d8dce5;
   --color-error: #dc2626;
   --color-on-error: #ffffff;
+  --color-arena-field: #070b14;
+  --color-ball-cyan: #5eead4;
+  --color-ball-violet: #c4b5fd;
+  --color-ball-amber: #fcd34d;
+  --color-ball-rose: #fb7185;
+  --color-ball-lime: #a3e635;
+  --color-ball-sky: #7dd3fc;
+  --color-ball-orange: #fb923c;
+  --color-ball-pink: #f472b6;
 
   /* shadcn/ui names, mapped onto the tokens above */
   --color-foreground: var(--color-on-background);
@@ -157,4 +166,13 @@
   --color-outline: #2d3343;
   --color-error: #f87171;
   --color-on-error: #450a0a;
+  --color-arena-field: #070b14;
+  --color-ball-cyan: #5eead4;
+  --color-ball-violet: #c4b5fd;
+  --color-ball-amber: #fcd34d;
+  --color-ball-rose: #fb7185;
+  --color-ball-lime: #a3e635;
+  --color-ball-sky: #7dd3fc;
+  --color-ball-orange: #fb923c;
+  --color-ball-pink: #f472b6;
 }

@@ -3,16 +3,166 @@ import Foundation
 
 /// User-facing copy. Keys and placeholders match the Android and web apps.
 nonisolated enum Strings {
+    /// Ball collisions
+    static var arenaBallCollision: String { NSLocalizedString("arena.ballCollision", comment: "") }
+
+    /// Custom
+    static var arenaBenchmarkCustom: String { NSLocalizedString("arena.benchmark.custom", comment: "") }
+
+    /// Extreme
+    static var arenaBenchmarkExtreme: String { NSLocalizedString("arena.benchmark.extreme", comment: "") }
+
+    /// Heavy
+    static var arenaBenchmarkHeavy: String { NSLocalizedString("arena.benchmark.heavy", comment: "") }
+
+    /// Light
+    static var arenaBenchmarkLight: String { NSLocalizedString("arena.benchmark.light", comment: "") }
+
+    /// Medium
+    static var arenaBenchmarkMedium: String { NSLocalizedString("arena.benchmark.medium", comment: "") }
+
+    /// Run benchmark
+    static var arenaBenchmarkRun: String { NSLocalizedString("arena.benchmark.run", comment: "") }
+
+    /// Benchmark running
+    static var arenaBenchmarkRunning: String { NSLocalizedString("arena.benchmark.running", comment: "") }
+
+    /// Stress
+    static var arenaBenchmarkStress: String { NSLocalizedString("arena.benchmark.stress", comment: "") }
+
+    /// Duration (seconds)
+    static var arenaBenchmarkDuration: String { NSLocalizedString("arena.benchmarkDuration", comment: "") }
+
+    /// Benchmarks
+    static var arenaBenchmarks: String { NSLocalizedString("arena.benchmarks", comment: "") }
+
+    /// Game arena
+    static var arenaCanvasLabel: String { NSLocalizedString("arena.canvasLabel", comment: "") }
+
+    /// Controls
+    static var arenaControls: String { NSLocalizedString("arena.controls", comment: "") }
+
+    /// Frame-time distribution
+    static var arenaDistribution: String { NSLocalizedString("arena.distribution", comment: "") }
+
+    /// Ball glow
+    static var arenaGlow: String { NSLocalizedString("arena.glow", comment: "") }
+
+    /// FPS and active balls
+    static var arenaGraph: String { NSLocalizedString("arena.graph", comment: "") }
+
+    /// Initial balls
+    static var arenaInitialCount: String { NSLocalizedString("arena.initialCount", comment: "") }
+
+    /// Balls bounce inside the arena. Each new wall hit spawns more balls, up to the maximum you set.
+    static var arenaLead: String { NSLocalizedString("arena.lead", comment: "") }
+
+    /// Maximum balls
+    static var arenaMaxCount: String { NSLocalizedString("arena.maxCount", comment: "") }
+
+    /// Unavailable
+    static var arenaMemoryUnavailable: String { NSLocalizedString("arena.memoryUnavailable", comment: "") }
+
+    /// Active balls
+    static var arenaMetricActive: String { NSLocalizedString("arena.metric.active", comment: "") }
+
+    /// Balls created
+    static var arenaMetricCreated: String { NSLocalizedString("arena.metric.created", comment: "") }
+
+    /// FPS
+    static var arenaMetricFps: String { NSLocalizedString("arena.metric.fps", comment: "") }
+
+    /// Average frame (ms)
+    static var arenaMetricFrame: String { NSLocalizedString("arena.metric.frame", comment: "") }
+
+    /// Maximum FPS
+    static var arenaMetricMaxFps: String { NSLocalizedString("arena.metric.maxFps", comment: "") }
+
+    /// Memory (MB)
+    static var arenaMetricMemory: String { NSLocalizedString("arena.metric.memory", comment: "") }
+
+    /// Minimum FPS
+    static var arenaMetricMinFps: String { NSLocalizedString("arena.metric.minFps", comment: "") }
+
+    /// p95 frame (ms)
+    static var arenaMetricP95: String { NSLocalizedString("arena.metric.p95", comment: "") }
+
+    /// Peak balls
+    static var arenaMetricPeak: String { NSLocalizedString("arena.metric.peak", comment: "") }
+
+    /// Runtime (s)
+    static var arenaMetricRuntime: String { NSLocalizedString("arena.metric.runtime", comment: "") }
+
+    /// Wall collisions
+    static var arenaMetricWalls: String { NSLocalizedString("arena.metric.walls", comment: "") }
+
+    /// Performance
+    static var arenaMetrics: String { NSLocalizedString("arena.metrics", comment: "") }
+
+    /// Duplication multiplier
+    static var arenaMultiplier: String { NSLocalizedString("arena.multiplier", comment: "") }
+
+    /// Arena
+    static var arenaNav: String { NSLocalizedString("arena.nav", comment: "") }
+
+    /// Pause
+    static var arenaPause: String { NSLocalizedString("arena.pause", comment: "") }
+
+    /// Ball radius
+    static var arenaRadius: String { NSLocalizedString("arena.radius", comment: "") }
+
+    /// Reset
+    static var arenaReset: String { NSLocalizedString("arena.reset", comment: "") }
+
+    /// Resume
+    static var arenaResume: String { NSLocalizedString("arena.resume", comment: "") }
+
+    /// Random seed
+    static var arenaSeed: String { NSLocalizedString("arena.seed", comment: "") }
+
+    /// 0 picks a new seed each start
+    static var arenaSeedHint: String { NSLocalizedString("arena.seedHint", comment: "") }
+
+    /// Ball speed
+    static var arenaSpeed: String { NSLocalizedString("arena.speed", comment: "") }
+
+    /// Start
+    static var arenaStart: String { NSLocalizedString("arena.start", comment: "") }
+
+    /// Idle
+    static var arenaStatusIdle: String { NSLocalizedString("arena.status.idle", comment: "") }
+
+    /// Paused
+    static var arenaStatusPaused: String { NSLocalizedString("arena.status.paused", comment: "") }
+
+    /// Running
+    static var arenaStatusRunning: String { NSLocalizedString("arena.status.running", comment: "") }
+
+    /// Benchmark history
+    static var arenaSummary: String { NSLocalizedString("arena.summary", comment: "") }
+
+    /// No benchmark runs yet
+    static var arenaSummaryEmpty: String { NSLocalizedString("arena.summaryEmpty", comment: "") }
+
+    /// Ball Multiplication Arena
+    static var arenaTitle: String { NSLocalizedString("arena.title", comment: "") }
+
+    /// Ball trails
+    static var arenaTrails: String { NSLocalizedString("arena.trails", comment: "") }
+
+    /// Wall duplication
+    static var arenaWallDuplication: String { NSLocalizedString("arena.wallDuplication", comment: "") }
+
     /// Back
     static var commonBack: String { NSLocalizedString("common.back", comment: "") }
 
     /// Settings
     static var homeOpenSettings: String { NSLocalizedString("home.openSettings", comment: "") }
 
-    /// This app is built natively for iOS, Android and the web from one shared spec. Describe what you want to build to your coding agent, and it will build it for all three.
+    /// Bounce and duplicate balls in the arena, and measure frame time as the count climbs. On Android, open it from this screen. On the web, use Arena in the header.
     static var homeWelcomeBody: String { NSLocalizedString("home.welcomeBody", comment: "") }
 
-    /// You're all set
+    /// Ball Multiplication Arena
     static var homeWelcomeTitle: String { NSLocalizedString("home.welcomeTitle", comment: "") }
 
     /// Close menu

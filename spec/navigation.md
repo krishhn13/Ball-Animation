@@ -5,6 +5,7 @@ The app's screens, their route names, and how each platform presents them. Route
 | Screen | Route | Web path | Reached from |
 |---|---|---|---|
 | Home | `home` | `/` | App start |
+| Arena | `arena` | `/arena` | Header (web), Home button (Android) |
 | Settings | `settings` | `/settings` | Home's Settings entry |
 
 ## Per platform

@@ -12,4 +12,13 @@
     <color name="token_outline">#FFD8DCE5</color>
     <color name="token_error">#FFDC2626</color>
     <color name="token_on_error">#FFFFFFFF</color>
+    <color name="token_arena_field">#FF070B14</color>
+    <color name="token_ball_cyan">#FF5EEAD4</color>
+    <color name="token_ball_violet">#FFC4B5FD</color>
+    <color name="token_ball_amber">#FFFCD34D</color>
+    <color name="token_ball_rose">#FFFB7185</color>
+    <color name="token_ball_lime">#FFA3E635</color>
+    <color name="token_ball_sky">#FF7DD3FC</color>
+    <color name="token_ball_orange">#FFFB923C</color>
+    <color name="token_ball_pink">#FFF472B6</color>
 </resources>

@@ -7,7 +7,7 @@ design changes. Token values live in contracts/tokens.json; this file explains h
 
 ## Direction
 
-_Not described yet. Describe the look you want (for example "calm and minimal" or "bold and playful") and your coding agent will set colors, type and spacing to match._
+Dark arcade field inside a calm product shell. The arena itself is a near-black surface with neon generation colors. The rest of the app keeps the shared surface, type, and controls. Glow is drawn with cached sprites, not blurred shadows, so a full field of balls stays cheap to draw.
 
 ## Consistency
 
@@ -75,6 +75,7 @@ How each platform builds the shared patterns. Add a row whenever a new pattern a
 | Settings or form | `Form` with sections, on `background` with `surface` rows (`scrollContentBackground(.hidden)`) | Column with section headers | Sections in cards |
 | Single choice | Inline `Picker` (checkmarks) | Radio buttons | Radio group |
 | Card | `AppColors.surface` fill, `AppRadius.lg` corners | `Surface` in `AppTheme.colors.surface`, `AppRadius.lg` corners | `bg-surface rounded-lg` |
+| Arena canvas | n/a | Compose `Canvas` on `Route.Arena`, drawing the body table each frame. `arenaField` fills the field. `ballCyan` through `ballPink` are the eight generation colors. | One `<canvas>` on `/arena`. Balls are drawn from the animation engine's body table. The same field and generation colors. |
 | Primary action | `.buttonStyle(.primary)` (Core/DesignSystem/PrimaryButtonStyle.swift): `onPrimary` on `primary`. Not plain `.borderedProminent`, whose white text is unreadable on a light dark-mode `primary` | `Button` | `button` with `bg-primary text-on-primary` |
 | Icon | `Image(AppIcon.settings)` (a template image) | `Icon(AppIcons.settings, contentDescription = ...)` | `<AppIcons.settings className="size-icon-md" />` |
 

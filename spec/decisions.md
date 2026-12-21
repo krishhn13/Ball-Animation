@@ -2,6 +2,12 @@
 
 A dated log of product and technical decisions, and of assumptions made along the way. Newest first.
 
+## 2026-12-17: Arena benchmark is on Android and the web
+
+Ball Multiplication Arena runs on Android and the web. Each app keeps the body table in its own frame loop, because a per-frame simulation is not stored product state and does not go through the shared Rust store. iOS is still `n/a`. Home on Android opens the arena. The web header does the same.
+
+Settings state still lives in Rust, below.
+
 ## 2026-12-02: Settings state lives in Rust
 
 What the user sees does not change. `settings_load` and `settings_reduce` in `logic/src/settings_logic.rs` own the appearance choice: the default for a missing or unknown stored value, the next choice after a tap, and the id to persist. Each view model calls those functions and performs the effects. Repositories store the raw string under `settings.appearance` and do not interpret it. Copy, the version line, and applying the choice to UIKit, the system night mode, or the document stay in the apps. The web document script that runs before the Rust module loads still matches `appearance_is_dark`, because the module is not available before the first paint.

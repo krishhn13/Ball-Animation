@@ -16,6 +16,15 @@ nonisolated enum AppColors {
     static let outline = Color(light: 0xD8DCE5FF, dark: 0x2D3343FF)
     static let error = Color(light: 0xDC2626FF, dark: 0xF87171FF)
     static let onError = Color(light: 0xFFFFFFFF, dark: 0x450A0AFF)
+    static let arenaField = Color(light: 0x070B14FF, dark: 0x070B14FF)
+    static let ballCyan = Color(light: 0x5EEAD4FF, dark: 0x5EEAD4FF)
+    static let ballViolet = Color(light: 0xC4B5FDFF, dark: 0xC4B5FDFF)
+    static let ballAmber = Color(light: 0xFCD34DFF, dark: 0xFCD34DFF)
+    static let ballRose = Color(light: 0xFB7185FF, dark: 0xFB7185FF)
+    static let ballLime = Color(light: 0xA3E635FF, dark: 0xA3E635FF)
+    static let ballSky = Color(light: 0x7DD3FCFF, dark: 0x7DD3FCFF)
+    static let ballOrange = Color(light: 0xFB923CFF, dark: 0xFB923CFF)
+    static let ballPink = Color(light: 0xF472B6FF, dark: 0xF472B6FF)
 }
 
 /// Spacing, in points.

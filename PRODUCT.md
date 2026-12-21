@@ -7,17 +7,18 @@ and keeps it current as the product changes. Keep it short: details belong in sp
 
 ## In one sentence
 
-_Not described yet. Tell your coding agent what you want to build._
+Animation Tester is a browser benchmark that multiplies bouncing balls until the animation engine shows its limits.
 
 ## Who it's for
 
-_Not described yet._
+Engineers measuring how an animation runtime holds up as the number of moving objects climbs into the thousands.
 
 ## Features
 
 | Feature | Spec | Summary |
 |---|---|---|
-| Home | [spec/features/home.md](spec/features/home.md) | Starter screen with a welcome card |
+| Home | [spec/features/home.md](spec/features/home.md) | Welcome and a pointer to the arena |
+| Arena | [spec/features/arena.md](spec/features/arena.md) | Web benchmark: bouncing balls that split on wall hits, with live frame-time metrics |
 | Settings | [spec/features/settings.md](spec/features/settings.md) | Appearance (System, Light, Dark) and app version |
 
 ## Platforms
@@ -36,7 +37,10 @@ Domain terms, defined once. Code uses these exact names on every platform.
 
 | Term | Meaning |
 |---|---|
+| Ball | One independently animated body: its own position, velocity, and generation. |
+| Generation | How many wall splits produced a ball. Generation 0 is spawned at the start. Each split adds one. Colors repeat every eight generations. |
+| Benchmark | A timed run that records frame time, peak ball count, and a summary that can be compared with an earlier run. |
 
 ## Out of scope
 
-_Nothing yet._
+- The arena benchmark on iOS. Android and the web both run it. iOS keeps Home and Settings.

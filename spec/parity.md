@@ -10,10 +10,36 @@ test drives the real UI (iOS UI tests, Android Compose tests, web tests that ren
 
 | Feature | iOS | Android | Web |
 |---|---|---|---|
+| [Ball Multiplication Arena](features/arena.md) | ➖ n/a | ➖ n/a | ✅ done · 20/20 tested |
 | [Home](features/home.md) | ✅ done · 3/3 tested | ✅ done · 3/3 tested | ✅ done · 3/3 tested |
 | [Settings](features/settings.md) | ✅ done · 6/6 tested | ✅ done · 6/6 tested | ✅ done · 6/6 tested |
 
 ## Acceptance criteria coverage
+
+### Ball Multiplication Arena
+
+| Criterion | iOS | Android | Web |
+|---|---|---|---|
+| AC-arena-1 (ui): Start runs the chosen initial count. Pause and reset update the session status. | ➖ | ➖ | ✅ |
+| AC-arena-2 (ui): Speed, radius, maximum, multiplier, seed, trails, glow, ball collisions, and wall duplication are editable. | ➖ | ➖ | ✅ |
+| AC-arena-3 (ui): Light, Medium, Heavy, Extreme, and Stress presets are available. Light loads 100 balls. Duration and Run benchmark are available for a custom run. | ➖ | ➖ | ✅ |
+| AC-arena-4 (ui): The dashboard shows active balls, balls created, wall collisions, FPS, average frame time, p95 frame time, minimum and maximum FPS, runtime, memory, the FPS graph, and benchmark history. | ➖ | ➖ | ✅ |
+| AC-arena-5: A wall hit reflects the ball and keeps it inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-6: A wall hit spawns new balls equal to the multiplier, and the original ball keeps moving. | ➖ | ➖ | ✅ |
+| AC-arena-7: Holding a wall, including a corner, does not spawn again until the ball leaves it. | ➖ | ➖ | ✅ |
+| AC-arena-8: The active count never exceeds the maximum. | ➖ | ➖ | ✅ |
+| AC-arena-9: 100 simultaneous balls stay active and inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-10: 500 simultaneous balls stay active and inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-11: 1000 simultaneous balls stay active and inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-12: 5000 simultaneous balls stay active and inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-13: 10000 simultaneous balls stay active and inside the arena. | ➖ | ➖ | ✅ |
+| AC-arena-14: Rapid creation stops at the maximum, and every ball is tracked. | ➖ | ➖ | ✅ |
+| AC-arena-15: Pause freezes motion and resume continues it, including when toggled rapidly. | ➖ | ➖ | ✅ |
+| AC-arena-16: Reset during a run clears balls and counters, destruction leaves no holes, and a later start works. | ➖ | ➖ | ✅ |
+| AC-arena-17: A long run stays finite, inside the arena, and under the maximum. | ➖ | ➖ | ✅ |
+| AC-arena-18: The same seed reproduces positions. | ➖ | ➖ | ✅ |
+| AC-arena-19: Each ball keeps its own velocity, and ball-to-ball collision changes the balls that meet. | ➖ | ➖ | ✅ |
+| AC-arena-20: A finished benchmark records peak balls, the frame-time distribution, and a comparison with the previous summary. | ➖ | ➖ | ✅ |
 
 ### Home
 

@@ -31,12 +31,13 @@ The first screen. It names the app, welcomes the user and leads to Settings. It'
 ## Platform notes
 
 - iOS: large navigation title; the Settings entry is a gear button in the toolbar.
-- Android: top app bar with the app name; the Settings entry is a gear action in the app bar.
+- Android: top app bar with the app name; the Settings entry is a gear action in the app bar. `home.openArena` on the welcome card opens the arena.
 - Web: the site header shows the app name as a link to Home. Home content starts with the welcome card. Settings is a gear link in that header, on every page. Extra destinations go in `SiteHeader` once (header row on wide windows, left drawer below `md`). `nav.openMenu` and `nav.closeMenu` are web-only.
 
 ## Test IDs
 
 - `home.openSettings`: the Settings entry point.
+- `home.openArena` (not on iOS or web): opens the arena from the Android welcome card.
 - `nav.menuToggle` (not on iOS, Android): leading hamburger that opens the compact web left drawer when there is a destination besides Home
 - `nav.menu` (not on iOS, Android): the left drawer on compact viewports
 - `nav.menuClose` (not on iOS, Android): closes the left drawer

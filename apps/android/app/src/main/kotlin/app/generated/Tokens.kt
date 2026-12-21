@@ -38,6 +38,15 @@ data class AppColorTokens(
     val outline: Color,
     val error: Color,
     val onError: Color,
+    val arenaField: Color,
+    val ballCyan: Color,
+    val ballViolet: Color,
+    val ballAmber: Color,
+    val ballRose: Color,
+    val ballLime: Color,
+    val ballSky: Color,
+    val ballOrange: Color,
+    val ballPink: Color,
 )
 
 val LightAppColors = AppColorTokens(
@@ -52,6 +61,15 @@ val LightAppColors = AppColorTokens(
     outline = Color(0xFFD8DCE5),
     error = Color(0xFFDC2626),
     onError = Color(0xFFFFFFFF),
+    arenaField = Color(0xFF070B14),
+    ballCyan = Color(0xFF5EEAD4),
+    ballViolet = Color(0xFFC4B5FD),
+    ballAmber = Color(0xFFFCD34D),
+    ballRose = Color(0xFFFB7185),
+    ballLime = Color(0xFFA3E635),
+    ballSky = Color(0xFF7DD3FC),
+    ballOrange = Color(0xFFFB923C),
+    ballPink = Color(0xFFF472B6),
 )
 
 val DarkAppColors = AppColorTokens(
@@ -66,6 +84,15 @@ val DarkAppColors = AppColorTokens(
     outline = Color(0xFF2D3343),
     error = Color(0xFFF87171),
     onError = Color(0xFF450A0A),
+    arenaField = Color(0xFF070B14),
+    ballCyan = Color(0xFF5EEAD4),
+    ballViolet = Color(0xFFC4B5FD),
+    ballAmber = Color(0xFFFCD34D),
+    ballRose = Color(0xFFFB7185),
+    ballLime = Color(0xFFA3E635),
+    ballSky = Color(0xFF7DD3FC),
+    ballOrange = Color(0xFFFB923C),
+    ballPink = Color(0xFFF472B6),
 )
 
 /** Maps the tokens onto Material 3 color roles, so stock components match the design. */

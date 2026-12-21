@@ -8,10 +8,60 @@ type Plural = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }
 
 const messages: Record<Locale, Record<string, string | Plural>> = {
   "en": {
+    "arena.ballCollision": "Ball collisions",
+    "arena.benchmark.custom": "Custom",
+    "arena.benchmark.extreme": "Extreme",
+    "arena.benchmark.heavy": "Heavy",
+    "arena.benchmark.light": "Light",
+    "arena.benchmark.medium": "Medium",
+    "arena.benchmark.run": "Run benchmark",
+    "arena.benchmark.running": "Benchmark running",
+    "arena.benchmark.stress": "Stress",
+    "arena.benchmarkDuration": "Duration (seconds)",
+    "arena.benchmarks": "Benchmarks",
+    "arena.canvasLabel": "Game arena",
+    "arena.controls": "Controls",
+    "arena.distribution": "Frame-time distribution",
+    "arena.glow": "Ball glow",
+    "arena.graph": "FPS and active balls",
+    "arena.initialCount": "Initial balls",
+    "arena.lead": "Balls bounce inside the arena. Each new wall hit spawns more balls, up to the maximum you set.",
+    "arena.maxCount": "Maximum balls",
+    "arena.memoryUnavailable": "Unavailable",
+    "arena.metric.active": "Active balls",
+    "arena.metric.created": "Balls created",
+    "arena.metric.fps": "FPS",
+    "arena.metric.frame": "Average frame (ms)",
+    "arena.metric.maxFps": "Maximum FPS",
+    "arena.metric.memory": "Memory (MB)",
+    "arena.metric.minFps": "Minimum FPS",
+    "arena.metric.p95": "p95 frame (ms)",
+    "arena.metric.peak": "Peak balls",
+    "arena.metric.runtime": "Runtime (s)",
+    "arena.metric.walls": "Wall collisions",
+    "arena.metrics": "Performance",
+    "arena.multiplier": "Duplication multiplier",
+    "arena.nav": "Arena",
+    "arena.pause": "Pause",
+    "arena.radius": "Ball radius",
+    "arena.reset": "Reset",
+    "arena.resume": "Resume",
+    "arena.seed": "Random seed",
+    "arena.seedHint": "0 picks a new seed each start",
+    "arena.speed": "Ball speed",
+    "arena.start": "Start",
+    "arena.status.idle": "Idle",
+    "arena.status.paused": "Paused",
+    "arena.status.running": "Running",
+    "arena.summary": "Benchmark history",
+    "arena.summaryEmpty": "No benchmark runs yet",
+    "arena.title": "Ball Multiplication Arena",
+    "arena.trails": "Ball trails",
+    "arena.wallDuplication": "Wall duplication",
     "common.back": "Back",
     "home.openSettings": "Settings",
-    "home.welcomeBody": "This app is built natively for iOS, Android and the web from one shared spec. Describe what you want to build to your coding agent, and it will build it for all three.",
-    "home.welcomeTitle": "You're all set",
+    "home.welcomeBody": "Bounce and duplicate balls in the arena, and measure frame time as the count climbs. On Android, open it from this screen. On the web, use Arena in the header.",
+    "home.welcomeTitle": "Ball Multiplication Arena",
     "nav.closeMenu": "Close menu",
     "nav.home": "Home",
     "nav.openMenu": "Open menu",
@@ -48,6 +98,206 @@ function fill(template: string, args: Record<string, string | number>): string {
 
 /** User-facing copy. Keys and placeholders match the iOS and Android apps. */
 export const strings = {
+  /** Ball collisions */
+  get arenaBallCollision() {
+    return text("arena.ballCollision")
+  },
+  /** Custom */
+  get arenaBenchmarkCustom() {
+    return text("arena.benchmark.custom")
+  },
+  /** Extreme */
+  get arenaBenchmarkExtreme() {
+    return text("arena.benchmark.extreme")
+  },
+  /** Heavy */
+  get arenaBenchmarkHeavy() {
+    return text("arena.benchmark.heavy")
+  },
+  /** Light */
+  get arenaBenchmarkLight() {
+    return text("arena.benchmark.light")
+  },
+  /** Medium */
+  get arenaBenchmarkMedium() {
+    return text("arena.benchmark.medium")
+  },
+  /** Run benchmark */
+  get arenaBenchmarkRun() {
+    return text("arena.benchmark.run")
+  },
+  /** Benchmark running */
+  get arenaBenchmarkRunning() {
+    return text("arena.benchmark.running")
+  },
+  /** Stress */
+  get arenaBenchmarkStress() {
+    return text("arena.benchmark.stress")
+  },
+  /** Duration (seconds) */
+  get arenaBenchmarkDuration() {
+    return text("arena.benchmarkDuration")
+  },
+  /** Benchmarks */
+  get arenaBenchmarks() {
+    return text("arena.benchmarks")
+  },
+  /** Game arena */
+  get arenaCanvasLabel() {
+    return text("arena.canvasLabel")
+  },
+  /** Controls */
+  get arenaControls() {
+    return text("arena.controls")
+  },
+  /** Frame-time distribution */
+  get arenaDistribution() {
+    return text("arena.distribution")
+  },
+  /** Ball glow */
+  get arenaGlow() {
+    return text("arena.glow")
+  },
+  /** FPS and active balls */
+  get arenaGraph() {
+    return text("arena.graph")
+  },
+  /** Initial balls */
+  get arenaInitialCount() {
+    return text("arena.initialCount")
+  },
+  /** Balls bounce inside the arena. Each new wall hit spawns more balls, up to the maximum you set. */
+  get arenaLead() {
+    return text("arena.lead")
+  },
+  /** Maximum balls */
+  get arenaMaxCount() {
+    return text("arena.maxCount")
+  },
+  /** Unavailable */
+  get arenaMemoryUnavailable() {
+    return text("arena.memoryUnavailable")
+  },
+  /** Active balls */
+  get arenaMetricActive() {
+    return text("arena.metric.active")
+  },
+  /** Balls created */
+  get arenaMetricCreated() {
+    return text("arena.metric.created")
+  },
+  /** FPS */
+  get arenaMetricFps() {
+    return text("arena.metric.fps")
+  },
+  /** Average frame (ms) */
+  get arenaMetricFrame() {
+    return text("arena.metric.frame")
+  },
+  /** Maximum FPS */
+  get arenaMetricMaxFps() {
+    return text("arena.metric.maxFps")
+  },
+  /** Memory (MB) */
+  get arenaMetricMemory() {
+    return text("arena.metric.memory")
+  },
+  /** Minimum FPS */
+  get arenaMetricMinFps() {
+    return text("arena.metric.minFps")
+  },
+  /** p95 frame (ms) */
+  get arenaMetricP95() {
+    return text("arena.metric.p95")
+  },
+  /** Peak balls */
+  get arenaMetricPeak() {
+    return text("arena.metric.peak")
+  },
+  /** Runtime (s) */
+  get arenaMetricRuntime() {
+    return text("arena.metric.runtime")
+  },
+  /** Wall collisions */
+  get arenaMetricWalls() {
+    return text("arena.metric.walls")
+  },
+  /** Performance */
+  get arenaMetrics() {
+    return text("arena.metrics")
+  },
+  /** Duplication multiplier */
+  get arenaMultiplier() {
+    return text("arena.multiplier")
+  },
+  /** Arena */
+  get arenaNav() {
+    return text("arena.nav")
+  },
+  /** Pause */
+  get arenaPause() {
+    return text("arena.pause")
+  },
+  /** Ball radius */
+  get arenaRadius() {
+    return text("arena.radius")
+  },
+  /** Reset */
+  get arenaReset() {
+    return text("arena.reset")
+  },
+  /** Resume */
+  get arenaResume() {
+    return text("arena.resume")
+  },
+  /** Random seed */
+  get arenaSeed() {
+    return text("arena.seed")
+  },
+  /** 0 picks a new seed each start */
+  get arenaSeedHint() {
+    return text("arena.seedHint")
+  },
+  /** Ball speed */
+  get arenaSpeed() {
+    return text("arena.speed")
+  },
+  /** Start */
+  get arenaStart() {
+    return text("arena.start")
+  },
+  /** Idle */
+  get arenaStatusIdle() {
+    return text("arena.status.idle")
+  },
+  /** Paused */
+  get arenaStatusPaused() {
+    return text("arena.status.paused")
+  },
+  /** Running */
+  get arenaStatusRunning() {
+    return text("arena.status.running")
+  },
+  /** Benchmark history */
+  get arenaSummary() {
+    return text("arena.summary")
+  },
+  /** No benchmark runs yet */
+  get arenaSummaryEmpty() {
+    return text("arena.summaryEmpty")
+  },
+  /** Ball Multiplication Arena */
+  get arenaTitle() {
+    return text("arena.title")
+  },
+  /** Ball trails */
+  get arenaTrails() {
+    return text("arena.trails")
+  },
+  /** Wall duplication */
+  get arenaWallDuplication() {
+    return text("arena.wallDuplication")
+  },
   /** Back */
   get commonBack() {
     return text("common.back")
@@ -56,11 +306,11 @@ export const strings = {
   get homeOpenSettings() {
     return text("home.openSettings")
   },
-  /** This app is built natively for iOS, Android and the web from one shared spec. Describe what you want to build to your coding agent, and it will build it for all three. */
+  /** Bounce and duplicate balls in the arena, and measure frame time as the count climbs. On Android, open it from this screen. On the web, use Arena in the header. */
   get homeWelcomeBody() {
     return text("home.welcomeBody")
   },
-  /** You're all set */
+  /** Ball Multiplication Arena */
   get homeWelcomeTitle() {
     return text("home.welcomeTitle")
   },

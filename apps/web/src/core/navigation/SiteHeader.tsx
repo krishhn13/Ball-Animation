@@ -19,9 +19,8 @@ const iconButtonClass =
  * List each destination once: the header row on a wide window, this same array in the left drawer below `md`.
  * Do not add a sidebar, a bottom bar, or a second copy of these links.
  */
-const destinations: { to: string; label: string }[] = []
-
 export function SiteHeader() {
+  const destinations = [{ to: '/arena' as const, label: strings.arenaNav }]
   const pathname = useRouterState({ select: (state) => state.location.pathname })
   const [open, setOpen] = useState(false)
   const hasDrawer = destinations.length > 0
